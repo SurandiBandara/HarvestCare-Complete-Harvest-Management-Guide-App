@@ -10,6 +10,24 @@
         android:layout_height="wrap_content"
         android:padding="20dp">
 
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Back"
+            android:textSize="15sp"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF" />
+
+        <ImageView
+            android:id="@+id/imgVeg"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Vegetable image"
+            android:layout_marginTop="12dp"
+            android:background="#FFFFFF" />
+
         <TextView
             android:id="@+id/tvVegName"
             android:layout_width="wrap_content"
@@ -17,6 +35,7 @@
             android:textSize="26sp"
             android:textStyle="bold"
             android:textColor="#2E7D32"
+            android:layout_marginTop="12dp"
             android:layout_marginBottom="12dp" />
 
         <TextView

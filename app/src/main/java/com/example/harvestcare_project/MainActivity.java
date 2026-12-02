@@ -4,10 +4,9 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
-// Main page - HarvestCare
-// Bhagya Surandi Bandara - GWU/HICT/2021/62
 public class MainActivity extends AppCompatActivity {
     Button btnPre, btnPost;
     @Override
@@ -16,8 +15,10 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
         btnPre = findViewById(R.id.btnPre);
         btnPost = findViewById(R.id.btnPost);
+
         btnPre.setOnClickListener(new View.OnClickListener() {
             @Override public void onClick(View v) {
+                Toast.makeText(MainActivity.this, "Pre clicked", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(MainActivity.this, VegetableListActivity.class);
                 intent.putExtra("MODE", "PRE");
                 startActivity(intent);
@@ -25,6 +26,7 @@ public class MainActivity extends AppCompatActivity {
         });
         btnPost.setOnClickListener(new View.OnClickListener() {
             @Override public void onClick(View v) {
+                Toast.makeText(MainActivity.this, "Post clicked", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(MainActivity.this, VegetableListActivity.class);
                 intent.putExtra("MODE", "POST");
                 startActivity(intent);
