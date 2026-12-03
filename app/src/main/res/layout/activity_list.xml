@@ -6,6 +6,14 @@
     android:padding="20dp"
     android:background="#E8F5E9">
 
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:text="Back"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF" />
+
     <TextView
         android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
@@ -14,6 +22,7 @@
         android:textSize="22sp"
         android:textStyle="bold"
         android:textColor="#2E7D32"
+        android:layout_marginTop="16dp"
         android:layout_marginBottom="18dp" />
 
     <Button
@@ -58,9 +67,8 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
         android:text="Tap one vegetable to see guide."
+        android:textSize="14sp"
         android:textColor="#666666"
-        android:textSize="14sp" />
+        android:layout_marginTop="16dp" />
 </LinearLayout>
-
