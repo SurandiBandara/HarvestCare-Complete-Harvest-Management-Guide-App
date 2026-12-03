@@ -9,6 +9,9 @@ import android.widget.EditText;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.room.Room;
+import com.google.firebase.database.DatabaseReference;
+import com.google.firebase.database.FirebaseDatabase;
+import java.util.HashMap;
 
 public class LoginActivity extends AppCompatActivity {
     EditText edtName, edtEmail;
@@ -41,9 +44,19 @@ public class LoginActivity extends AppCompatActivity {
                 } else if (!email.contains("@") || !email.contains(".")) {
                     Toast.makeText(LoginActivity.this, "Enter valid email", Toast.LENGTH_SHORT).show();
                 } else {
+
                     new Thread(new Runnable() {
                         @Override public void run() {
+                            // 1. Save to Room (local database)
                             db.userDao().insert(new User(name, email));
+
+                            // 2. Save to Firebase (online database)
+                            DatabaseReference ref = FirebaseDatabase.getInstance().getReference("users");
+                            String key = ref.push().getKey();
+                            HashMap<String, String> map = new HashMap<>();
+                            map.put("name", name);
+                            map.put("email", email);
+                            ref.child(key).setValue(map);
                             runOnUiThread(new Runnable() {
                                 @Override public void run() {
                                     SharedPreferences.Editor editor = pref.edit();

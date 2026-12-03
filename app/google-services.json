@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864761740211",
+    "project_id": "harvestcare-450a2",
+    "storage_bucket": "harvestcare-450a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864761740211:android:917db529e4e4ad9ab3a9c6",
+        "android_client_info": {
+          "package_name": "com.example.harvestcare_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzQov_Ye94Lae49yqUuTuYy5vrAhSPmqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
