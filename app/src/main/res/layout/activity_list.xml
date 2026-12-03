@@ -58,8 +58,9 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
         android:text="Tap one vegetable to see guide."
-        android:textSize="14sp"
         android:textColor="#666666"
-        android:layout_marginTop="16dp" />
+        android:textSize="14sp" />
 </LinearLayout>
+

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="#E8F5E9">
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:text="Back"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="About Us"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HarvestCare helps vegetable farmers to reduce wastage and keep vegetables fresh.\n\nIt gives Pre Harvesting and Post Harvesting guides for Tomato, Carrot, Cabbage and Brinjal.\n\nStudent: Bhagya Surandi Bandara\nID: GWU/HICT/2021/62\nGampaha Wickramarachchi University of Indigenous Medicine\n\nProject:HICT 31033 – MOBILE APPLICATION DEVELOPMENT"
+        android:textSize="16sp"
+        android:background="#FFFFFF"
+        android:padding="14dp" />
+</LinearLayout>
